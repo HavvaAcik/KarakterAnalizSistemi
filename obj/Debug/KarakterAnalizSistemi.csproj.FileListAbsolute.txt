@@ -1,0 +1,11 @@
+C:\Users\acikh\source\repos\KarakterAnalizSistemi\bin\Debug\KarakterAnalizSistemi.exe.config
+C:\Users\acikh\source\repos\KarakterAnalizSistemi\bin\Debug\KarakterAnalizSistemi.exe
+C:\Users\acikh\source\repos\KarakterAnalizSistemi\bin\Debug\KarakterAnalizSistemi.pdb
+C:\Users\acikh\source\repos\KarakterAnalizSistemi\obj\Debug\KarakterAnalizSistemi.csproj.AssemblyReference.cache
+C:\Users\acikh\source\repos\KarakterAnalizSistemi\obj\Debug\KarakterAnalizSistemi.Properties.Resources.resources
+C:\Users\acikh\source\repos\KarakterAnalizSistemi\obj\Debug\KarakterAnalizSistemi.csproj.GenerateResource.cache
+C:\Users\acikh\source\repos\KarakterAnalizSistemi\obj\Debug\KarakterAnalizSistemi.csproj.CoreCompileInputs.cache
+C:\Users\acikh\source\repos\KarakterAnalizSistemi\obj\Debug\KarakterAnalizSistemi.exe
+C:\Users\acikh\source\repos\KarakterAnalizSistemi\obj\Debug\KarakterAnalizSistemi.pdb
+C:\Users\acikh\source\repos\KarakterAnalizSistemi\obj\Debug\KarakterAnalizSistemi.exe.config
+C:\Users\acikh\source\repos\KarakterAnalizSistemi\obj\Debug\KarakterAnalizSistemi.Form1.resources
